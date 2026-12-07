@@ -1,0 +1,208 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    background-color: #171412;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+.hero {
+    height: 100%;
+    padding: 32px 48px 80px;
+    background-image: linear-gradient(#000b, transparent 27%), url("./FFTablet_1100x.progressive.webp");
+    background-position: center bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr);
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    font: bold 14px Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.menu-items {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.logo img {
+    display: block;
+    width: 48px;
+    border-radius: 50%;
+}
+
+.project {
+    justify-self: end;
+    padding: 18px 37px;
+    border: 2px solid white;
+}
+
+
+.hire,
+.tagline-small,
+.intro-small {
+    display: none;
+}
+
+.heading {
+    min-width: 0;
+    margin-right: -24px;
+    margin-left: -24px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.heading h1 {
+    margin: 58px 0 35px;
+    font-size: 176px;
+    line-height: 1;
+    font-weight: normal;
+    letter-spacing: -12px;
+    transform: scaleY(1.2);
+}
+
+.tagline-wide,
+.tagline-small {
+    font-size: 17px;
+    letter-spacing: 5px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    padding: 0 28px;
+}
+
+.intro-wide p {
+    margin: 0;
+    font-size: 27px;
+    line-height: 1.32;
+}
+
+.about img {
+    display: block;
+    width: 190px;
+    justify-self: end;
+}
+
+.stamp {
+    display: grid;
+    place-content: center;
+    width: 106px;
+    height: 106px;
+    border: 1px solid #fff9;
+    border-radius: 50%;
+    text-align: center;
+    text-transform: uppercase;
+    font: 10px Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.stamp strong {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+@media (max-width: 1200px) {
+    .hero {
+        min-height: 0;
+        padding-top: 59px;
+        padding-bottom: 46px;
+        background-position: center, center bottom;
+    }
+
+    .menu {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+    .menu-items {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 32px;
+    }
+
+    .heading {
+        margin-top: 62px;
+    }
+
+
+    .logo,
+    .project,
+    .heading h1,
+    .tagline-wide,
+    .intro-wide,
+    .stamp {
+        display: none;
+    }
+
+    .hire,
+    .tagline-small,
+    .intro-small {
+        display: block;
+    }
+
+    .tagline-small {
+        font-size: 17px;
+        letter-spacing: 5px;
+    }
+
+    .intro-small p {
+        margin: 30px 0 0;
+        font-size: 27px;
+        line-height: 1.35;
+        text-transform: none;
+    }
+
+    .about {
+        display: flex;
+        justify-content: center;
+    }
+
+    .about img {
+        width: 210px;
+    }
+}
+
+
+@media (max-height: 700px) {
+    .hero {
+        padding-top: 28px;
+        padding-bottom: 26px;
+    }
+
+    .heading {
+        margin-top: 32px;
+    }
+
+    .heading h1 {
+        margin: 20px 0;
+        font-size: 145px;
+        letter-spacing: -9px;
+    }
+
+    .intro-small p {
+        margin-top: 18px;
+        font-size: 24px;
+    }
+
+    .about img {
+        width: 155px;
+    }
+}
